@@ -1,1 +1,0 @@
-![](file:///C:/Users/oluwa/OneDrive/Desktop/SDP/diagrams/activityregloginhome.png)
