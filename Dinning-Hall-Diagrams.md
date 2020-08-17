@@ -18,3 +18,12 @@
 ![](https://media-protected.taiga.io/attachments/0/a/7/d/5bccadaa8f88321bc5d4b13139116eee0202bd18af17770c91affbc1edb6/logical_view_class_diagram.jpg?token=XzKzNw%3ArkVXpH_AfNEt39okwJI0ePaHwv4QFw8-APi3MV69DMqlWzZIH1uO2AjiqaMnZhlLnoclQmbecbffcChXWSm9Kw)
 
 ![](https://media-protected.taiga.io/attachments/5/b/5/2/04fb9945ad713aab497860ed0f3a2a4fc344df1f1cd32ecd867de4bcf425/logical_view_statechart.jpg?token=XzKzNw%3A0t58xTHc80HKbKy9QHCkGOu88D3GrxHVIfnog91sz41u0eNbv3yYQRV2UrquImXuqJP2RGq1-b3KbonuwGH67A)
+
+
+
+
+
+# Sprint 2
+### Logical View
+
+![](https://media-protected.taiga.io/attachments/8/b/a/b/f2d37c6258a36d2888a536c2a10a533fa73c5b7f4d11ab0cf88f38d1997b/dh-logical-view2.png?token=Xzperg%3AP5r2OeahPyvTHWgrIXyyv_O_uq82Ab2IP8v1SR_mlljemI7UFxCGFZXJBSAmeik8UzQb6JbG_ix-_59yMdClKg)
