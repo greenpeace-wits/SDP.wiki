@@ -24,7 +24,7 @@
 
 
 # Sprint 2
-### Logical View
+### Deployment View
 
 ![](https://media-protected.taiga.io/attachments/8/b/a/b/f2d37c6258a36d2888a536c2a10a533fa73c5b7f4d11ab0cf88f38d1997b/dh-logical-view2.png?token=Xzperg%3AP5r2OeahPyvTHWgrIXyyv_O_uq82Ab2IP8v1SR_mlljemI7UFxCGFZXJBSAmeik8UzQb6JbG_ix-_59yMdClKg)
 
@@ -37,3 +37,7 @@
 ![](https://media-protected.taiga.io/attachments/c/d/7/5/4df5129e638e56e5f4f4480b8e7cf0442ca9a22b119998ebe92be52851c2/updatedactivity.png?token=X0O3Tw%3Ao_HAyX-ygWT2MBz0r07ZeDYNAN4dqow1JWpAv0cRJFkx7xo9wTY4TC4BI7-bVmKcjKgXHW7Uh-2TK8uszbMReQ)
 
 ![](https://media-protected.taiga.io/attachments/c/f/7/1/7204696a06a70921adfa4c1a8cb08ddf71d8e1e37a9f5276f84a87964a66/logical_view_class_diagram.jpg?token=X0O32A%3A0Dk7gZUttK4ZPUJ1UbZiqNTY9JPuGBMrVu4RdDT3Ecw7ysLsf2X-2Rmj0N1RRjTuGg1lsdajlNVz2W0T6sHoSA)
+
+### Physical View
+
+https://media-protected.taiga.io/attachments/9/3/b/0/8d5c0ae75d6f74714a8ae2c4f627ae6fe5fee2650cb162bcf7171875b402/switch-and-webservers-1vpd.jpg?token=X0PegA%3A42jUGS-fcudgvpDCPkiT70BwVvfzJzvMEYRgfnXtM-56KR9n9F6kgEymrbAxtQI7dXuLtHaNUtMrd3GpTGGTZw
