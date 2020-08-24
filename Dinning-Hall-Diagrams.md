@@ -40,4 +40,4 @@
 
 ### Physical View
 
-https://media-protected.taiga.io/attachments/9/3/b/0/8d5c0ae75d6f74714a8ae2c4f627ae6fe5fee2650cb162bcf7171875b402/switch-and-webservers-1vpd.jpg?token=X0PegA%3A42jUGS-fcudgvpDCPkiT70BwVvfzJzvMEYRgfnXtM-56KR9n9F6kgEymrbAxtQI7dXuLtHaNUtMrd3GpTGGTZw
+![](https://media-protected.taiga.io/attachments/9/3/b/0/8d5c0ae75d6f74714a8ae2c4f627ae6fe5fee2650cb162bcf7171875b402/switch-and-webservers-1vpd.jpg?token=X0PegA%3A42jUGS-fcudgvpDCPkiT70BwVvfzJzvMEYRgfnXtM-56KR9n9F6kgEymrbAxtQI7dXuLtHaNUtMrd3GpTGGTZw)
