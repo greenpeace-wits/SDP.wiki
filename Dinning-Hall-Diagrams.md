@@ -34,9 +34,9 @@
 
 ### Logical View 
 
-![](https://media-protected.taiga.io/attachments/c/d/7/5/4df5129e638e56e5f4f4480b8e7cf0442ca9a22b119998ebe92be52851c2/updatedactivity.png?token=X0O3Tw%3Ao_HAyX-ygWT2MBz0r07ZeDYNAN4dqow1JWpAv0cRJFkx7xo9wTY4TC4BI7-bVmKcjKgXHW7Uh-2TK8uszbMReQ)
+![](https://media-protected.taiga.io/attachments/a/f/5/9/4a4975c621d6faaf12f6348b0360309abfbcd89e61ff174800962d5cdf81/logical_view_statechart.png?token=X1OXJw%3APRU-Dob-E8zOhMfIRPj1-dDiC8tFhDVgmYLA5wQowYVs2KuohkVp1pHxguC-DaoPktcuZZ0SfTEL248UY71P8w)
 
-![](https://media-protected.taiga.io/attachments/c/f/7/1/7204696a06a70921adfa4c1a8cb08ddf71d8e1e37a9f5276f84a87964a66/logical_view_class_diagram.jpg?token=X0O32A%3A0Dk7gZUttK4ZPUJ1UbZiqNTY9JPuGBMrVu4RdDT3Ecw7ysLsf2X-2Rmj0N1RRjTuGg1lsdajlNVz2W0T6sHoSA)
+![](https://media-protected.taiga.io/attachments/3/f/7/0/d49eb9a92e276428dcca6fff12a2efe5e09622fde780e258557418197a94/logical_view_class_diagram.png?token=X1OXNQ%3AFEn6kBaT6g7WY5DeNtnB6725ZzFVkW568v09PCrV9JRsM87SNvQvWn6w0PtFWZM-tBXe6JVk1DuA1rnGLRgdLw)
 
 ### Physical View
 
