@@ -1,8 +1,8 @@
-# SPRINT 1
+## Sprint 1
 
 ## Logical View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/1logicView.jpg)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logicalview1.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/1ActualLogicalView1.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/actualLogicalView1.jpg)
 
 ## Development View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment.png)
@@ -12,7 +12,44 @@
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceloginhome.png)
 
 ## Physical View
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/physicalview1.jpg)
+
+## Activity Diagram
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/activityregloginhome.png)
+
+
+
+# SPRINT 2
+
+## Logical View 
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/1logicView.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logicalview1.jpg)
+
+## Development View
+//
+
+## Process View 
+
+
+## Physical View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/Switch%20and%20WebServers.jpg)
+
 
 ## Activity Diagram
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/updatedactivitydiagram.png)
+
+
+
+# Sprint 3
+
+## Logical View 
+
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart.png)
+
+## Development View
+
+## Process View 
+
+## Physical View
+
