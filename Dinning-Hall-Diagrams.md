@@ -1,22 +1,16 @@
-## Sprint 1
+# Sprint 3
 
 ## Logical View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/1ActualLogicalView1.jpg)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/actualLogicalView1.jpg)
+
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart.png)
 
 ## Development View
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment3.png)
 
 ## Process View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceregister.png)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceloginhome.png)
 
 ## Physical View
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/physicalview1.jpg)
-
-## Activity Diagram
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/activityregloginhome.png)
-
 
 
 # SPRINT 2
@@ -41,18 +35,21 @@
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/updatedactivitydiagram.png)
 
 
-
-# Sprint 3
+## Sprint 1
 
 ## Logical View 
-
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram.png)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/1ActualLogicalView1.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/actualLogicalView1.jpg)
 
 ## Development View
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment3.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment.png)
 
 ## Process View 
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceregister.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceloginhome.png)
 
 ## Physical View
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/physicalview1.jpg)
 
+## Activity Diagram
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/activityregloginhome.png)
