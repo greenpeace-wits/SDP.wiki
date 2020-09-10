@@ -29,6 +29,8 @@
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment2.png)
 
 ## Process View 
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceregister.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceloginhome.png)
 
 
 ## Physical View
