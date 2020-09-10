@@ -8,9 +8,7 @@
 ![](https://media-protected.taiga.io/attachments/a/c/a/4/643dc78590f4c9ad6918d4dfde75f6d519e1688da51a673a368bc1b0626c/sequenceregister-1.png?token=XzKx8Q%3A_jd-g6LgFEpdvK7CzUoPJej2ulfuDi1E3H0CTU-LEAdiYXid1PYIja29UV-DT-XOi2oIJHUms6Sy7-FdrupgPw)
 
 ### Deployment View
-
-![](https://media-protected.taiga.io/attachments/a/a/7/2/c23495c55c963e8078f21afe6ec9472084e64ea228a2fdcb83d76e327727/dhdevelopment.png?token=XzKzNw%3AeqMTae7E4nOiHGedq8lHb6F_AdXAsQyH1QgoxknLZHDyJqAgylGZZQG2gd4pn1xQrxebJDHG_s6b4bB21tgQpQ)
-
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment.png)
 ### Physical View
 ![](https://media-protected.taiga.io/attachments/a/4/a/1/f6c72fe295928e22e60eaf19a6b00b8764b698ea9e492d13a8daa67229b0/dd.jpg?token=XzKzNw%3AGYZuOOTvsJjdQkBcmdE6v5EW8CA4qpYothtIlUJAn7FZhJX4R9fqja3RksJ7bgEpCWt4rDxVJUb_nHBxbAtLHQ)
 
@@ -20,7 +18,9 @@
 ![](https://media-protected.taiga.io/attachments/5/b/5/2/04fb9945ad713aab497860ed0f3a2a4fc344df1f1cd32ecd867de4bcf425/logical_view_statechart.jpg?token=XzKzNw%3A0t58xTHc80HKbKy9QHCkGOu88D3GrxHVIfnog91sz41u0eNbv3yYQRV2UrquImXuqJP2RGq1-b3KbonuwGH67A)
 
 
+***
 
+***
 
 
 # Sprint 2
@@ -41,3 +41,13 @@
 ### Physical View
 
 ![](https://media-protected.taiga.io/attachments/9/3/b/0/8d5c0ae75d6f74714a8ae2c4f627ae6fe5fee2650cb162bcf7171875b402/switch-and-webservers-1vpd.jpg?token=X0PegA%3A42jUGS-fcudgvpDCPkiT70BwVvfzJzvMEYRgfnXtM-56KR9n9F6kgEymrbAxtQI7dXuLtHaNUtMrd3GpTGGTZw)
+
+
+***
+
+***
+
+
+# Sprint 3
+
+
