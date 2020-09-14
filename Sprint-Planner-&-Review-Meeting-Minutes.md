@@ -11,3 +11,6 @@ Sprint 2 review
 
 ***
 [Sprint 3 planning](https://media-protected.taiga.io/attachments/b/2/2/c/404e48f1b3b614e42bdde788babd65dfb770e43c25f3a776926c3f73e627/sprint3-planner.png?token=X19j_A%3AC9zlNYVHiyLmDEOYZH409vMEmgsThG6d-2uFQhAY32GF0OP6Nz0HFHL1YqyO_-6JqcTg0jJTkIUa8f-6b3nObQ)
+
+***
+[Sprint 3 review](https://media-protected.taiga.io/attachments/a/1/f/c/b38d74db0db908b11b21453475ad7b432d8664eaa1fec893051d38e54f3f/sprint3-review.png?token=X19j_A%3ANv8eGg1IayOvMPIlttuEqdWzTdZQeit1MiyjTw6fyghBf6524TTqpFc6oDnhbGsBa2DCpqWjKZfzh6K2aTwmIA)
