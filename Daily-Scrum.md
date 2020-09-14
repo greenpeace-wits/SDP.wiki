@@ -2,4 +2,4 @@
 
 [Sprint 2](https://github.com/greenpeace-wits/SDP/blob/test/admin/Daily%20Scrum/chat_aug25retrospective.txt)
 
-[https://github.com/greenpeace-wits/SDP/blob/test/admin/Daily%20Scrum/26Aug_14Sep.txt](Sprint 3)
+[Sprint 3](https://github.com/greenpeace-wits/SDP/blob/test/admin/Daily%20Scrum/26Aug_14Sep.txt)
