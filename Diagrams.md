@@ -11,6 +11,7 @@
 ## Process View 
 
 ## Physical View
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/physicalView3.png)
 
 
 # SPRINT 2
