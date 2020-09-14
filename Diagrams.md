@@ -1,7 +1,6 @@
 # Sprint 3
 
 ## Logical View 
-
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram.png)
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart.png)
 
@@ -9,9 +8,13 @@
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment3.png)
 
 ## Process View 
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequence3.png)
 
 ## Physical View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/physicalView3.png)
+
+Activity Diagram
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/activity3.png)
 
 
 # SPRINT 2
