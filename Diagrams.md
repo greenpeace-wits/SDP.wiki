@@ -1,8 +1,14 @@
+# Sprint 4
+
+## Logical View 
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram4.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart4.png)
+
 # Sprint 3
 
 ## Logical View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram.png)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram3.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart3.png)
 
 ## Development View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment3.png)
@@ -20,8 +26,8 @@
 # SPRINT 2
 
 ## Logical View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/1logicView.jpg)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logicalview1.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram2.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart2.jpg)
 
 ## Development View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment2.png)
@@ -42,8 +48,8 @@
 ## Sprint 1
 
 ## Logical View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/1ActualLogicalView1.jpg)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/actualLogicalView1.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram1.jpg)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart2.jpg)
 
 ## Development View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment.png)
