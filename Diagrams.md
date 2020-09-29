@@ -69,7 +69,7 @@
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/deployment%20diagram%203.png)
 
 ## Process View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/deployment%20diagram%204.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequence3.png)
 
 ## Physical View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/physicalView3.png)
