@@ -62,11 +62,11 @@
 # Sprint 4
 
 ## Logical View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram4.png)
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart4.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/class%20diagram.drawio)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/state%20chart.png)
 
 ## Development View
-
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/deployment%20diagram%203.png)
 
 ## Process View 
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/deployment%20diagram%204.png)
