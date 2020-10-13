@@ -66,7 +66,7 @@
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/state%20chart.png)
 
 ## Development View
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment4.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment4-2.png)
 
 ## Process View 
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/activity%20diagram%204.png)
