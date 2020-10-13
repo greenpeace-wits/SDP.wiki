@@ -13,6 +13,9 @@
 ## Physical View
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/physicalView3.png)
 
+## Activity Diagram
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/activity3.png)
+
 # Sprint 3
 
 ## Logical View 
