@@ -1,7 +1,7 @@
 # Sprint 4
 
 ## Logical View 
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_class_diagram4.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_4.png)
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/state%20chart.png)
 
 ## Development View
