@@ -38,7 +38,7 @@
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/logical_view_statechart2.jpg)
 
 ## Development View
-![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/deployment%20diagram%202.png)
+![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/dhDevelopment2.png)
 
 ## Process View 
 ![](https://github.com/greenpeace-wits/SDP/blob/test/admin/diagrams/sequenceregister.png)
